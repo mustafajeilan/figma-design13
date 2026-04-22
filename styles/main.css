@@ -1,0 +1,149 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Times, 'Times New Roman', Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.main-container {
+  display: flex;
+  justify-content: center;
+  /* align-items: center; */
+  gap: 20px;
+  width: 2200px;
+  max-width: 80%;
+  margin-inline: auto;
+  /* border: 5px solid blue; */
+  padding: 2rem;
+}
+
+
+.first-part,
+.second-part,
+.third-part {
+  flex: 1;
+  /* width: 32%; */
+  /* border: 5px solid green; */
+  /* max-width: 100vw; */
+  /* overflow: hidden; */
+}
+
+/* first part styles */
+.first-part {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+}
+
+
+.content-part{
+  /* width: 300px; */
+  /* padding-bottom: 12rem; */
+  /* line-height: 1.2; */
+  /* word-spacing: 1.8; */
+
+  /* paragraph styles */
+  p {
+    /* max-width: 70%; */
+    font-size: 1.5rem;
+    font-weight: 100;
+  }
+}
+
+.logos-part {
+  position: relative;
+  /* background-color: red; */
+  z-index: 10;
+}
+
+.model-bottom {
+  width: 100%;
+  object-fit: cover;
+}
+
+.explosion-image {
+  position: absolute;
+  height: 120px;
+  top: -120px;
+  left: 100px;
+}
+
+.star1-image {
+  position: absolute;
+  height: 220px;
+  top: -180px;
+  right: -50px;
+  margin-top: 4rem;
+}
+
+/* second part styles */
+
+.second-part {
+  background-image: url('/images/background-image.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  text-align: center;
+  align-self: center;
+  height: 500px;
+  min-height: fit-content;
+  max-width: 270px;
+  font-weight: 500;
+  /* margin-right: 40px; */
+  padding: 2rem;
+  /* border: solid 2px red; */
+}
+
+.second-part h1 {
+  font-size: 4rem;
+  margin-bottom: 40px;
+}
+
+.second-part p {
+  font-size: 1rem;
+  margin-bottom: 40px;
+}
+
+button {
+  background-color: black;
+  color: white;
+  font-size: 1.2rem;
+  padding: 10px 24px;
+  border-radius: 32px;
+  /* margin-bottom: 2rem; */
+}
+
+/* third part styles */
+.third-part {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  p {
+  font-weight: 100;
+  font-size: 1.5rem;
+  }
+}
+
+.star2-image {
+  position: absolute;
+  height: 160px;
+  bottom: 80px;
+  right: 300px;
+}
+
+.party-image {
+  position: absolute;
+  height: 140px;
+  bottom: 60px;
+  right: 100px;
+}
+
+.model-top {
+  width: 100%;
+  object-fit: cover;
+  margin-bottom: 8rem;
+}
+
